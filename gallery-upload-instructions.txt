@@ -1,0 +1,11 @@
+ADD PHOTOS HERE
+
+Put approved gallery images in public/gallery/photos/. Supported formats: JPG, JPEG, PNG, WebP, GIF and AVIF.
+Use descriptive filenames, for example: mangrove-field-visit.jpg
+
+After adding or removing photos, run this command from the project root:
+
+  node scripts/build-gallery.js
+
+Then restart or redeploy the app. The manifest is public/gallery/gallery.json.
+The photo title and alt text are generated from each filename. Keep filenames descriptive and avoid personal or sensitive information.
